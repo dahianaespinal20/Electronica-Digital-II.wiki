@@ -12,4 +12,14 @@ resultados de cada ronda en la terminal. Adicionalmente, el sistema incluye un t
 de juego activado por interrupciones, basado en la dinámica de Simón dice, en el cual se
 evalúa la memoria y la secuencia de estímulos del jugador.
 
+##Caracteristicas
+
+Posibilidad de jugar 1 o 2.
+Tres LEDs y un buzer funcional.
+Control del tiempo mediante programación.
+Filtrado de rebotes en los botones por software.
+Registro y actualización de puntos durante el juego.
+Castigo al jugador por presionar incorrectamente.
+Función especial “Simón Dice” que se activa con un evento del botón.
+
 
