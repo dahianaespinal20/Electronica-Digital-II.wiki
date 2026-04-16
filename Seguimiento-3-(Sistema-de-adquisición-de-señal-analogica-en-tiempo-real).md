@@ -5,12 +5,18 @@ El sistema implementa la adquisición y procesamiento en tiempo real de una señ
 
 ### Caracteristicas
 Adquisición de señal ECG mediante ADC de 12 bits.
+
 Control de la frecuencia de muestreo usando temporizador hardware.
+
 Implementación de filtros digitales:
      * Promedio móvil.
      * Mediana.
      * Exponencial.
+
 Selección de filtros por el usuario (uno, varios, todos o ninguno).
+
 Visualización de la señal en tiempo real por monitor serial.
+
 Almacenamiento de datos en archivo .txt.
+
 Uso de LED indicador de adquisición.
