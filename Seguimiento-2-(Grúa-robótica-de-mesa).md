@@ -5,14 +5,10 @@ Este proyecto consiste en el diseño e implementación de una grúa robótica de
 El proyecto integra conceptos clave como conversión analógico-digital (ADC), generación de señales PWM para el control de servomotores, manejo de interrupciones y control por estados, logrando un sistema interactivo y funcional.
 
 ## Caracteristicas
-Control manual de la grúa mediante dos potenciómetros.
-
-Uso de dos servomotores para movimiento (base y brazo).
-
-Implementación de ADC con diferentes resoluciones (10 y 12 bits).
-
-Generación de señales PWM para posicionamiento de los servos.
-
-Dos modos automáticos:
-  Retorno a posición inicial.
-  Ejecución de secuencia predefinida.
+- Control manual de la grúa mediante dos potenciómetros.
+- Uso de dos servomotores para movimiento (base y brazo).
+- Implementación de ADC con diferentes resoluciones (10 y 12 bits).
+- Generación de señales PWM para posicionamiento de los servos.
+- Dos modos automáticos:
+  - Retorno a posición inicial.
+  - Ejecución de secuencia predefinida.
